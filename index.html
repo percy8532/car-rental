@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/44ef4008df.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="row nav__row">
+        <a href="#" class="nav__image__wrapper">
+          <img src="asset/logo.png" alt="" class="nav__image" />
+        </a>
+        <div class="nav__links">
+          <a href="#" class="nav__link">Home</a>
+          <a href="#" class="nav__link">About</a>
+          <a href="#" class="nav__link">Vehicle Models</a>
+          <a href="#" class="nav__link">Testimonials</a>
+          <a href="#" class="nav__link">Our Team</a>
+          <a href="#" class="nav__link">Contact</a>
+        </div>
+        <div class="nav__button">
+          <a href="#" class="nav__link">Sign In</a>
+          <button class="button__link__register">Register</button>
+        </div>
+        <button class="nav__menu" onclick="openMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+    <nav class="menu">
+      <button class="menu__close" onclick="closeMenu()">
+        <i class="fa-solid fa-x"></i>
+       
+      </button>
+       <div class="menu__links">
+          <a href="#" class="menu__link" onclick="closeMenu()">Home</a>
+          <a href="#" class="menu__link" onclick="closeMenu()">About</a>
+          <a href="#" class="menu__link" onclick="closeMenu()">Vehicle Modes</a>
+          <a href="#" class="menu__link" onclick="closeMenu()">Testimonials</a>
+          <a href="#" class="menu__link" onclick="closeMenu()">Our Team</a>
+          <a href="#" class="menu__link" onclick="closeMenu()">Contact</a>
+        </div>
+
+    </nav>
+
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <img src="asset/header-bg.png" alt="" class="header-bg" />
+        <div class="row header__row">
+          <div class="header__text">
+            <h4 class="text__title">Plan your trip now</h4>
+            <h1 class="text__subtitle">
+              Save <span class="color__code">big</span> with our car rental
+            </h1>
+            <p class="text__paragraph">
+              Rent the car of your dreams. Unbeatable prices, unlimited miles,
+              flexible pick-up options and much more.
+            </p>
+            <div class="header__text__buttons">
+              <button class="header__text__button header__text__book">
+                <span class="header__text__button__span">Book Ride</span
+                ><i class="fa-solid fa-circle-check"></i>
+              </button>
+              <button class="header__text__button header__text__Learn">
+                <span class="header__text__button__span">Learn More</span
+                ><i class="fa-solid fa-greater-than"></i>
+              </button>
+            </div>
+          </div>
+          <figure class="header__image__wrapper">
+            <img src="asset/header-car.png" alt="" class="header__image" />
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <!-- main -->
+    <main>
+      <section id="features">
+        <div class="container">
+          <div class="row features__row">
+            <h3 class="features__title">Plan your trip now</h3>
+            <h1 class="features__subtitle">Quick and easy car rental</h1>
+            <div class="features__list">
+              <div class="feature">
+                <div class="feature__image__wrapper">
+                  <img
+                    src="asset/feature-1.png"
+                    alt=""
+                    class="feature__image"
+                  />
+                </div>
+
+                <h4 class="feature__image__title">Select car</h4>
+                <p class="feature__paragraph">
+                  We offers a big range of vehicles for all your driving needs.
+                  We have the perfect car to meet your needs
+                </p>
+              </div>
+              <div class="feature">
+                <div class="feature__image__wrapper">
+                  <img
+                    src="asset/feature-2.png"
+                    alt=""
+                    class="feature__image"
+                  />
+                </div>
+
+                <h4 class="feature__image__title">Contact Operator</h4>
+                <p class="feature__paragraph">
+                  Our knowledgeable and friendly operators are always ready to
+                  help with any questions or concerns
+                </p>
+              </div>
+              <div class="feature">
+                <div class="feature__image__wrapper">
+                  <img
+                    src="asset/feature-3.png"
+                    alt=""
+                    class="feature__image"
+                  />
+                </div>
+
+                <h4 class="feature__image__title">Let's Drive</h4>
+                <p class="feature__paragraph">
+                  Whether you're hitting the open road, we've got you covered
+                  with our wide range of cars
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="banner">
+        <div class="banner__container">
+          <h2 class="banner__title">Save big with our cheap car rental!</h2>
+          <h3 class="banner__subtitle">
+            Top Airports. Local Suppliers.
+            <span class="banner__code">24/7</span>
+            Support
+          </h3>
+        </div>
+      </section>
+      <section id="choose">
+        <div class="container">
+          <div class="row choose__row">
+            <figure class="choose__image__wrapper">
+              <img src="asset/choose-car.png" alt="" class="choose__image" />
+            </figure>
+            <div class="choose__content">
+              <div class="choose__text">
+                <h3 class="choose__text__title">Why Choose Us</h3>
+                <h2 class="choose__text__subtitle">
+                  Best valued deals you will ever find
+                </h2>
+                <p class="choose__text__para">
+                  Discover the best deals you'll ever find with our unbeatable
+                  offers. We're dedicated to providing you with the best value
+                  for your money, so you can enjoy top-quality services and
+                  products without breaking the bank. Our deals are designed to
+                  give you the ultimate renting experience, so don't miss out on
+                  your chance to save big.
+                </p>
+                <button class="choose__text__button">
+                  <span class="choose__text__button__span">Find Details</span>
+                  <i
+                    class="fa-solid fa-greater-than choose__text__button__icon"
+                  ></i>
+                </button>
+              </div>
+              <div class="choose__features">
+                <div class="choose__feature">
+                  <figure class="choose__feature__image__wrapper">
+                    <img
+                      src="asset/choose-1.png"
+                      alt=""
+                      class="choose__feature__image"
+                    />
+                  </figure>
+                  <div class="choose__feature__text">
+                    <h4 class="choose__feature__text__title">
+                      Cross Country Drive
+                    </h4>
+                    <p class="choose__feature__para">
+                      Take your driving experience to the next level with our
+                      top-notch vehicles for your cross-country adventures.
+                    </p>
+                  </div>
+                </div>
+                <div class="choose__feature">
+                  <figure class="choose__feature__image__wrapper">
+                    <img
+                      src="asset/choose-2.png"
+                      alt=""
+                      class="choose__feature__image"
+                    />
+                  </figure>
+                  <div class="choose__feature__text">
+                    <h4 class="choose__feature__text__title">
+                      All Inclusive Pricing
+                    </h4>
+                    <p class="choose__feature__para">
+                      Get everything you need in one convenient, transparent
+                      price with our all-inclusive pricing policy.
+                    </p>
+                  </div>
+                </div>
+                <div class="choose__feature">
+                  <figure class="choose__feature__image__wrapper">
+                    <img
+                      src="asset/choose-3.png"
+                      alt=""
+                      class="choose__feature__image"
+                    />
+                  </figure>
+                  <div class="choose__feature__text">
+                    <h4 class="choose__feature__text__title">
+                      No Hidden Charges
+                    </h4>
+                    <p class="choose__feature__para">
+                      Enjoy peace of mind with our no hidden charges policy. We
+                      believe in transparent and honest pricing.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="Testimonials">
+        <div class="container">
+          <div class="row testimonials__row">
+            <h3 class="testimonial__title">Reviewed by People</h3>
+            <h1 class="testimonial__subtitle">Client's Testimonials</h1>
+            <p class="testimonial__para">
+              Discover the positive impact we've made on the our clients by
+              reading through their testimonials. Our clients have experienced
+              our service and results, and they're eager to share their positive
+              experiences with you.
+            </p>
+            <div class="testimonial__list">
+              <div class="testimonial">
+                <p class="testimonial__review">
+                  "We rented a car from this website and had an amazing
+                  experience! The booking was easy and the rental rates were
+                  very affordable. "
+                </p>
+                <div class="testimonial__info">
+                  <figure class="testimonial__image__wrapper">
+                    <img
+                      src="asset/testimonial-1.jpg"
+                      alt=""
+                      class="testimonial__image"
+                    />
+                  </figure>
+                  <div class="testimonial__info__profile">
+                    <h4 class="testimonial__info__name">Percy McCarthy</h4>
+                    <h5 class="testimonial__info__location">Saudi Arabia</h5>
+                  </div>
+
+                  <i
+                    class="fa-solid fa-quote-right testimonial__list__icon"
+                  ></i>
+                </div>
+              </div>
+              <div class="testimonial">
+                <p class="testimonial__review">
+                  "We rented a car from this website and had an amazing
+                  experience! The booking was easy and the rental rates were
+                  very affordable. "
+                </p>
+                <div class="testimonial__info">
+                  <figure class="testimonial__image__wrapper">
+                    <img
+                      src="asset/testimonial-2.jpg"
+                      alt=""
+                      class="testimonial__image"
+                    />
+                  </figure>
+                  <div class="testimonial__info__profile">
+                    <h4 class="testimonial__info__name">David Sam</h4>
+                    <h5 class="testimonial__info__location">United kindom</h5>
+                  </div>
+
+                  <i
+                    class="fa-solid fa-quote-right testimonial__list__icon"
+                  ></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="Downloads">
+        <div class="container">
+          <div class="row downloads__row">
+            <div class="download__text">
+              <h2 class="download__text__title">
+                Download our app to get most out of it
+              </h2>
+              <p class="download__text__para">
+                Thrown shy denote ten ladies though ask saw. Or by to he going
+                think order event music. Incommode so intention defective at
+                convinced. Led income months itself and houses you.
+              </p>
+              <div class="download__text__links">
+                <a href="#" class="download__text__link">
+                  <img
+                    src="asset/google-play.svg"
+                    alt=""
+                    class="download__text__link__image"
+                  />
+                </a>
+                <a href="#" class="download__text__link">
+                  <img
+                    src="asset/app-store.svg"
+                    alt=""
+                    class="download__text__link__image"
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row footer__row">
+          <div class="footer__intro footer__content">
+            <h4 class="footer__intro__title">CAR Rental</h4>
+            <p class="footer__intro__para">
+              We offer a big range of vehicles for all your driving needs. We
+              have the perfect car to meet your needs.
+            </p>
+
+            <div class="footer__intro__links">
+              <a href="#" class="footer__intro__link">
+                <i class="fa-solid fa-phone footer__intro__link__icon"></i>
+                <span class="footer__intro__link__span">(123) -4567-789</span>
+              </a>
+              <span class="footer__intro__link"
+                ><i
+                  class="fa-solid fa-envelope"
+                  class="footer__intro__link"
+                ></i>
+                carrental@gmail.com</span
+              >
+              <span class="footer__intro__link">Design by Percy_Dev</span>
+            </div>
+          </div>
+          <div class="footer__company footer__content">
+            <h4 class="footer__company__title">COMPANY</h4>
+            <div class="footer__company__links">
+              <a href="#" class="footer__company__link">New York</a>
+              <a href="#" class="footer__company__link">Careers</a>
+              <a href="#" class="footer__company__link">Mobile</a>
+              <a href="#" class="footer__company__link">Blog</a>
+              <a href="#" class="footer__company__link">How do we work</a>
+            </div>
+          </div>
+          <div class="footer__hours footer__content">
+            <h4 class="footer__hours__title">WORKING HOURS</h4>
+            <div class="footer__hours__list">
+              <span class="footer__hours__time"
+                >Monday-Fri: 9:00AM - 9:00PM</span
+              >
+              <span class="footer__hours__time">Sat: 9:00AM - 19:00PM</span>
+              <span class="footer__hours__time">Sun: Close</span>
+            </div>
+          </div>
+
+          <div class="footer__email footer__content">
+            <h4 class="footer__email__title">SUBSCRIPTION</h4>
+            <p class="footer__email__para">
+              Subscribe your Email address for latest news & updates.
+            </p>
+            <form action="#" class="footer__email__form">
+              <input
+                type="email"
+                placeholder="Enter Email Address"
+                class="footer__email__form__input"
+              />
+              <button class="footer__email__form__submit">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
